@@ -1,9 +1,6 @@
-# Arai60
-ソフトウェアエンジニアリング協会_Arai60
-
-## コーディング練習
-- 1日1問
-- まずはLeetCodeのArai60 をやる
+# Arai60とは?
+- [ソフトウェアエンジニアリング協会](https://www.swe.or.jp/) によるLeetCode選定問題集
+- [問題一覧](https://1kohei1.com/leetcode/)
 
 ## 1段階目（Step1）
 - 答えを見ずに解く

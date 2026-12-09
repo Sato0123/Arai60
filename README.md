@@ -2,6 +2,9 @@
 - [ソフトウェアエンジニアリング協会](https://www.swe.or.jp/) によるLeetCode選定問題集
 - [問題一覧](https://1kohei1.com/leetcode/)
 
+## Resources
+- [進捗管理表](https://docs.google.com/spreadsheets/d/1APe6NIxWlt7uFHkUVg9YBIMxAyIGjfsF5pv48xl8KiA/edit?usp=sharing)
+
 ## 1段階目（Step1）
 - 答えを見ずに解く
 - 5分考えても分からなかったら答えを見る
@@ -28,7 +31,7 @@
 ## レビュー方法
 - このリポジトリで問題ごとにbranchを切って、それに対してレビュー用のpull requestを出す。
 
-## Resources
+## Reference
 - 進め方の参考
- - http://github.com/skypenguins/coding-practicel
- - https://github.com/naoto-iwase/leetcode
+  - http://github.com/skypenguins/coding-practicel
+  - https://github.com/naoto-iwase/leetcode
